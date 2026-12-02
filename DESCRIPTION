@@ -1,0 +1,13 @@
+Package: tSBgamlss
+Type: Package
+Title: t-Simplex Binomial Family for GAMLSS
+Version: 0.2.0
+Authors@R: person("Kevin Cristopher", "Gargate Osorio", email = "gargate.kevin@pucp.pe", role = c("aut", "cre"))
+Description: t-Simplex Binomial distribution and regression with GAMLSS using transformed quadrature.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Imports: Rcpp, stats
+Suggests: gamlss
+LinkingTo: Rcpp
+SystemRequirements: C++11
+NeedsCompilation: yes

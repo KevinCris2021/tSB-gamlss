@@ -19,3 +19,4 @@ keywords:
   - "bounded count data"
   - "research software"
 license: MIT
+version: "0.2.0"
